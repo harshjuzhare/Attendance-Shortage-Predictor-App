@@ -1,3 +1,28 @@
 <resources>
     <string name="app_name">Attendance Shortage Predictor</string>
+    <string name="dashboard_greeting">YOUR ATTENDANCE, SIMPLIFIED</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="avatar_initials">HJ</string>
+    <string name="overall_attendance">Overall attendance</string>
+    <string name="sample_attendance_percentage">82%</string>
+    <string name="target_status">ABOVE TARGET</string>
+    <string name="attendance_target_hint">Target: 75%  •  7% above the required attendance</string>
+    <string name="quick_overview">Quick overview</string>
+    <string name="classes_attended">Classes attended</string>
+    <string name="sample_attended_count">41</string>
+    <string name="attended_caption">Present lectures</string>
+    <string name="total_classes">Total classes</string>
+    <string name="sample_total_count">50</string>
+    <string name="classes_caption">Conducted lectures</string>
+    <string name="subject_overview">Subject overview</string>
+    <string name="subjects_count">2 SUBJECTS</string>
+    <string name="sample_subject_one">Database Management</string>
+    <string name="sample_subject_one_percentage">88%</string>
+    <string name="sample_subject_two">Computer Networks</string>
+    <string name="sample_subject_two_percentage">68%</string>
+    <string name="attention_title">Attendance needs attention</string>
+    <string name="attention_message">Computer Networks is below the 75% target. Attend upcoming lectures to improve your attendance.</string>
+    <string name="subjects_coming_soon">Subject management is coming in the next module.</string>
+    <string name="predictor_coming_soon">Attendance predictor is coming in the next module.</string>
+    <string name="history_coming_soon">Attendance history is coming in the next module.</string>
 </resources>
